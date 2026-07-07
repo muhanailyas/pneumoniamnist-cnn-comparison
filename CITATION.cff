@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the repository and the MedMNIST benchmark source."
+title: "PneumoniaMNIST Deep Learning Comparison"
+type: software
+authors:
+  - family-names: "Ilyas"
+    given-names: "Muhana Fawwazy"
+    orcid: "https://orcid.org/0000-0002-0176-9773"
+repository-code: "https://github.com/muhanailyas/pneumoniamnist-deep-learning-comparison"
+url: "https://github.com/muhanailyas/pneumoniamnist-deep-learning-comparison"
+license: MIT
+version: "0.1.0"
+date-released: "2026-07-07"
+keywords:
+  - computer vision
+  - deep learning
+  - pneumonia
+  - chest x-ray
+  - PneumoniaMNIST
+  - MedMNIST
+  - convolutional neural network
+  - ResNet
+  - DenseNet
+  - transfer learning
+abstract: "A comparative PyTorch benchmark of baseline CNN, enhanced CNN, ResNet-18, and DenseNet-121 models for binary pneumonia classification using PneumoniaMNIST."
